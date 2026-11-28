@@ -35,7 +35,7 @@
 
 **`[02]` 📡 Production Wireless Firmware & Bootloader Pipelines** <br>
 > Engineered modular CMake (`cube-cmake`) firmware architectures, BLE Over-The-Air (OTA) bootloader workflows, and power-optimized GSM/GPS telemetry routines for commercial marine and industrial tracking hardware. <br>
-> <img src="https://img.shields.io/badge/MCU-STM32WB55-03234B?style=plastic&logo=stmicroelectronics&logoColor=white" /> <img src="https://img.shields.io/badge/Wireless-BLE_OTA-0082FC?style=plastic&logo=bluetooth&logoColor=white" /> <img src="https://img.shields.io/badge/Build-CMake_%2F_Ninja-064F8C?style=plastic&logo=cmake&logoColor=white" />
+> <img src="https://img.shields.io/badge/MCU-STM32 Devices-03234B?style=plastic&logo=stmicroelectronics&logoColor=white" /> <img src="https://img.shields.io/badge/Wireless-BLE_OTA-0082FC?style=plastic&logo=bluetooth&logoColor=white" /> <img src="https://img.shields.io/badge/Build-CMake_%2F_Ninja-064F8C?style=plastic&logo=cmake&logoColor=white" />
 
 <br>
 
